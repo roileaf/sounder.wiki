@@ -10,7 +10,7 @@ A small floating player for running a session, narrow enough (262px) to sit unde
 - The two-windows button on the [[deck|The Deck]].
 - The keybinding *Open or close the mini player*.
 
-It reopens by itself after a reload if it was open.
+It has no title bar, so it sits under a clock or calendar widget like a panel of its own. **Drag it by any empty spot** to move it, and close it with the **×** at the end of the bottom row. It reopens by itself after a reload if it was open, in the same place.
 
 ## What it shows
 
