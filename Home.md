@@ -18,7 +18,7 @@
 - [[Combat Music]]: music that follows the fight
 - [[Track Analyzer]]: tempo, key and mood heard in your tracks
 - [[Syrinscape]]: play Syrinscape Online without another module
-- [[Other Sound Modules]]: compendium playlists, MGS Toolbox, Soundbrett, PF2e Creature Sounds and more
+- [[Other Sound Modules]]: compendium playlists, Tabletop RPG Music, MGS Toolbox, Soundbrett, PF2e Creature Sounds and more
 - [[Area Soundscapes]]: regions that play a soundscape while the party is inside
 - [[Journal Links]]: play buttons in your journal pages
 - [[Importing from Playlist Plus]]

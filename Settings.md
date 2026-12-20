@@ -56,6 +56,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | Setting | Scope | What it does |
 |---|---|---|
 | Playlists in compendiums | world | List the tracks in playlist compendiums of content modules without importing them. A music track's playlist is imported once, the first time it plays. See [[Other Sound Modules]]. |
+| Tabletop RPG Music tags | world | Tabletop RPG Music tracks get the composer's own scene, type and mood tags, read from the Filter & Importer module's data. |
 | Michael Ghelfi Studios (MGS Toolbox) | world | Your MGS effects join the library, played for everyone by MGS Toolbox; MGS tracks get the catalogue's keywords and moods as tags. |
 | dScryb | world | With the dScryb module, the dScryb music, ambience and effects your account owns join the library. Sounder's music stops dScryb's. A spot effect can also name a dScryb effect: `dscryb:Sword Clash`. |
 | Sound modules' folders | world | List the files of Soundbrett, PF2e Creature Sounds, SoundFx Library and Moulinette downloads, when installed. |

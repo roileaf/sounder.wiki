@@ -12,6 +12,14 @@ Many content modules ship their music as playlist compendiums. Michael Ghelfi St
 
 Setting: *Playlists in compendiums*.
 
+## Tabletop RPG Music
+
+With the free **Tabletop RPG Music - Filter & Importer** module and any Tabletop RPG Music pack (the free module, Patreon, or Marketplace packs), every track of the pack gets the composer's own tags: its scene (tavern, dungeon, forest, ruins, boss…), its type (combat, suspense) and its mood (peaceful, dark, heroic, festive…). This works for tracks in their compendium playlists and for tracks you imported into your own playlists. The director then finds the right track by what it's made for, not just by its name.
+
+Setting, timbre and genre tags (fantasy, orchestral, sci-fi) aren't used.
+
+Setting: *Tabletop RPG Music tags*.
+
 ## MGS Toolbox (Michael Ghelfi Studios)
 
 With MGS Toolbox installed and connected to your Michael Ghelfi Studios account:
