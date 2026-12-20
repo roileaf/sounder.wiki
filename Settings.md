@@ -15,6 +15,10 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | Show what's playing | world | Briefly show the track name to everyone when a new music track starts. |
 | Show what's playing (this device) | client | Turn off to hide the track name card on this device only. |
 | Listen to tracks | world | The GM's browser listens to each playlist file once to learn its tempo, key, length and mood. See [[Track Analyzer]]. |
+| Even out track volume | world | Plays quiet music and ambience a little louder and loud ones softer, by how loud they were heard. |
+| Skip silence at start and end | world | Music and ambience start where the sound begins, end where it stops, and loop without dead air. |
+| Keep music out of ambience | world | Ambience files with music in them are marked, and the director never picks them as ambience. |
+| Start combat music at its peak | world | The director starts a slow-building combat track where it reaches full strength. Also switchable in the [[Track Analyzer]]. |
 
 ## Soundscapes and scenes
 
