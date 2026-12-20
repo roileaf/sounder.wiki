@@ -12,11 +12,22 @@ Many content modules ship their music as playlist compendiums. Michael Ghelfi St
 
 Setting: *Playlists in compendiums*.
 
+### Modules you haven't enabled
+
+A music or sound module you installed but didn't enable in this world still joins the library. Foundry hides a disabled module's compendiums, so Sounder lists the audio files in its folder instead:
+
+- Files are music, unless their folder says ambience ("ambiences") or effects ("sounds", "sfx").
+- Names come from the file names, made readable: `bw_nihon_combat_music_loop_01` shows as **Nihon Combat Music 01**.
+- Animated map files (`.webm`) in these modules are skipped.
+- There are no playlist names, so tracks are grouped by module and folder. Enable the module to get its own playlists.
+
+The first reload after installing or enabling a module scans its folder once. Setting: *Music modules that are off*.
+
 ## Tabletop RPG Music
 
 With the free **Tabletop RPG Music - Filter & Importer** module and any Tabletop RPG Music pack (the free module, Patreon, or Marketplace packs), every track of the pack gets the composer's own tags: its scene (tavern, dungeon, forest, ruins, boss…), its type (combat, suspense) and its mood (peaceful, dark, heroic, festive…). This works for tracks in their compendium playlists and for tracks you imported into your own playlists. The director then finds the right track by what it's made for, not just by its name.
 
-Setting, timbre and genre tags (fantasy, orchestral, sci-fi) aren't used.
+Setting, timbre and genre tags (fantasy, orchestral, sci-fi) aren't used. The tags work even with the pack and the importer installed but not enabled; enable the pack to use its compendium playlists.
 
 Setting: *Tabletop RPG Music tags*.
 
