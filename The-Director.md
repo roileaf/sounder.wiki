@@ -28,6 +28,10 @@ Time of day alone is never enough to pick an ambience: "it's night" won't put a 
 | **Suggest** | The suggestion is shown; you decide. |
 | **Autopilot** | When a scene is activated, its biome soundscape (built if needed) or its suggestion plays by itself (unless the scene has a linked soundscape or a Foundry playlist of its own). |
 
+## It keeps the music going
+
+When music the director picked (on Autopilot, or with *Play this music*) nears its end, the director fades into the next best fit for the scene instead of the next track in that playlist. It skips the track that's ending, the same file in other playlists, and the last few tracks it chose, so a long pack doesn't drift away from the scene or repeat itself. Music you start yourself, fight music, looping tracks and Syrinscape music still follow their own playlist. Turn this off with *The director keeps the music going*.
+
 ## Soundscapes the director builds
 
 When the scene names a place (forest, swamp, cave, city…), the director can build a whole soundscape for it: fitting music, up to two ambience layers, spot effects for the place, and sounds for the **creatures** on the scene. Press **Build** in the director panel or the mini player. It is saved once per biome ("Forest · Night", "Swamp · Rain") and reused whenever you're in such a place again; edit it like any soundscape and the director keeps your version. On Autopilot it builds and plays by itself.
