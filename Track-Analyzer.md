@@ -20,7 +20,7 @@ The GM's browser listens to each playlist file **once**, in the background, whil
 | **Peak** | Where a slow-building track reaches full strength (a ⛰ mark by the length; hover it). |
 | **Music in ambience** | An ambience file with a tune and a beat in it gets a red *music* tag. |
 
-From these, music earns **mood tags**: combat, boss, heroic, tension, dark, sad and calm. In the analyzer, green tags were heard in the audio and grey ones came from the name.
+From these, music earns **mood tags**: combat, boss, heroic, tension, dark, sad, calm and festive. Mystery and travel come only from names, or from your corrections. In the analyzer, green tags were heard in the audio and grey ones came from the name.
 
 A mood heard in the audio **never contradicts the name**: a track called "Action" is never tagged sad, and a "Calm" track is never tagged combat.
 
@@ -35,7 +35,7 @@ Four options, each with its own switch in the analyzer's footer (and in the [[Se
 
 ## Correcting it
 
-Click a track's **scale**, **key** or **mood tags** to correct them. Tick the moods it really has, pick its key or scale, and **Save**. Your correction always wins, also for the director, and is shared like the rest of the results. **Back to what was heard** removes it. Corrected tags show in amber with a pen mark.
+Click a track's **scale**, **key** or **mood tags** to correct them. Tick the moods it really has (all ten, mystery and travel included), pick its key or scale, and **Save**. Your correction always wins, also for the director, and is shared like the rest of the results. **Back to what was heard** removes it. Corrected tags show in amber with a pen mark.
 
 ## More like this
 
