@@ -83,4 +83,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | **Pause buttons on layers** (per user) | on | Each ambience layer in the mini player and the mixer gets a pause button. Paused Syrinscape sounds start over when played again. |
 | **Show a Syrinscape mood's sounds** (per user) | on | Under a playing mood, list its sounds, each with its own volume; the ones playing now are lit. |
 | **Library in columns** (per user) | on | A wide Sounder window shows the library in two or more columns. |
+| **Loop button** (per user) | on | A loop button beside skip in the music card and the mini player: the playing track starts over instead of moving on (Foundry's repeat). |
+| **Another suggestion button** (per user) | on | A shuffle button beside the director's Play steps to its next suggestion for the scene. |
+| **Preview suggestions** (per user) | on | A headphones button beside the director's Play: hear its music and ambience together, only on your computer, before playing them. |
 | **Sample rings on a mood's sounds** (per user) | on | A ring beside each of a mood's sounds runs round from one sample to the next. Needs Syrinscape playing inside Foundry. |

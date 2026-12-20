@@ -18,6 +18,10 @@ The chips under the scene name (*Combat*, *Day*) are what it understood. Hebrew 
 
 One music track and up to two ambience layers that complement each other: a second layer only joins if it adds something the first lacks (rain on top of a forest). Under the suggestion you see **why** it fits ("Fits Combat, Day · you played it here before") and a few alternatives to click instead.
 
+Beside **Play**:
+- **Headphones** plays the suggested music and ambience together, only for you, so you can hear it before the table does. Click again to stop; Play stops it too. Turn it off with *Preview suggestions*.
+- **Shuffle** steps to the director's next suggestion for the scene (another track and ambience) and wraps back to the best. While you're listening, the preview moves along with it. A new scene starts from the best again, and Autopilot always plays the best. Turn it off with *Another suggestion button*.
+
 Time of day alone is never enough to pick an ambience: "it's night" won't put a ship's deck on an underground tunnel.
 
 ## Modes

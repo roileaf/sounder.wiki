@@ -1,5 +1,8 @@
 # Troubleshooting
 
+**Installing fails with "No module manifest found at …/releases/latest/download/module.json".**
+That was the old manifest link, which stopped working because Sounder's releases are prereleases. Install with `https://raw.githubusercontent.com/roileaf/sounder/main/latest/module.json`. If you installed Sounder 0.1.13 or earlier, reinstall once with this link so Foundry keeps finding updates.
+
 **The director suggests something odd for my scene.**
 Look at the chips under the scene name: that's what it understood. Rename the scene or its folder to say what it is ("Cave – lower level"), or fix the tags of the tracks it picks by hand (the tag button on a library row).
 
