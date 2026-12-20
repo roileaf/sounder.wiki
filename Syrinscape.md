@@ -10,7 +10,7 @@ Sounder talks to **Syrinscape Online** directly. No other module is needed.
 ## What you get
 
 - Your Syrinscape **moods and elements appear in the library** next to your playlists: music as music, loops as ambience, one-shots as effects, and moods under their own filter. *Syrinscape genres* picks which parts of the Syrinscape library show up.
-- The **director can pick them** too (turn that off with *Let the director pick Syrinscape sounds*).
+- The **director can pick them** too (turn that off with *Let the director pick Syrinscape sounds*). When a Syrinscape sound and one of your own playlists fit equally, yours comes first, and voice elements (chants, a character's quoted lines) aren't suggested as background layers outside temple scenes.
 - A **Syrinscape strip** on the [[deck|The Deck]] shows what's playing, with a volume slider and stop buttons. Its mixer has every Syrinscape volume slider.
 - **Previews** play one of an element's samples in your browser only; nothing reaches the table.
 - Soundscapes can hold a Syrinscape mood and elements, and spot effects can fire Syrinscape one-shots.
