@@ -31,6 +31,17 @@ Setting, timbre and genre tags (fantasy, orchestral, sci-fi) aren't used. The ta
 
 Setting: *Tabletop RPG Music tags*.
 
+## Ivan Duch
+
+Ivan Duch's music packs (such as the Exclusive Pack) ship the composer's own tags for every track. Sounder reads them, so his music is found by what it's made for:
+
+- **Moods** (peaceful, tense, mysterious, heroic…), **places** (village, castle, cemetery…), **what's happening** (combat, stealth, celebration, ritual…) and **themes** (gothic, feywild, hells…) become Sounder tags the director matches.
+- A track listed for many places or activities at once fits anywhere, so those aren't made tags (or it would turn up in every scene); they're still search words.
+- **Factions** (vampires, orcs, fae…) and **music styles** (orchestral, piano, tribal…) become search words in the library.
+- His **sci-fi** tracks (sci-fi theme or outer space) count as sci-fi for *Keep to the game's genre*.
+
+Works for tracks in his compendium playlists and for ones you imported, whether the pack is enabled or not. Setting: *Ivan Duch's tags*.
+
 ## MGS Toolbox (Michael Ghelfi Studios)
 
 With MGS Toolbox installed and connected to your Michael Ghelfi Studios account:

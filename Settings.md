@@ -10,6 +10,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 |---|---|---|
 | Director | world | *Suggest* shows the music and ambience that fit the active scene. *Autopilot* also plays them when a scene is activated or combat starts. |
 | Learn from what I play | world | Remember what you play on each scene and suggest it first next time. |
+| Keep to the game's genre | world | *Automatic* guesses fantasy, modern or sci-fi from the game system; or pick one, or *Off*. The director leaves out music and ambience whose names point to another genre. See [[The Director]]. |
 | The director keeps the music going | world | When music the director picked ends, play the next best fit for the scene (not one heard lately) instead of the next track in its playlist; in a fight, the next fight track. Music you start yourself follows its playlist. |
 | True crossfade | world | Start the next track while the current one fades out, so playlists blend without a gap. |
 | Default fade (seconds) | world | Fade used when music or ambience without its own fade starts, stops or changes. Soundboard playlists never fade. 0 turns it off. |
@@ -57,6 +58,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 |---|---|---|
 | Playlists in compendiums | world | List the tracks in playlist compendiums of content modules without importing them. A music track's playlist is imported once, the first time it plays. See [[Other Sound Modules]]. |
 | Tabletop RPG Music tags | world | Tabletop RPG Music tracks get the composer's own scene, type and mood tags, read from the Filter & Importer module's data. |
+| Ivan Duch's tags | world | Tracks from Ivan Duch's music packs get the composer's own mood, place, activity and theme tags; his factions and music styles become search words. See [[Other Sound Modules]]. |
 | Michael Ghelfi Studios (MGS Toolbox) | world | Your MGS effects join the library, played for everyone by MGS Toolbox; MGS tracks get the catalogue's keywords and moods as tags. |
 | dScryb | world | With the dScryb module, the dScryb music, ambience and effects your account owns join the library. Sounder's music stops dScryb's. A spot effect can also name a dScryb effect: `dscryb:Sword Clash`. |
 | Music modules that are off | world | Installed music and sound modules you haven't enabled still join the library, listed from their folders. |
