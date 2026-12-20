@@ -10,7 +10,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 |---|---|---|
 | Director | world | *Suggest* shows the music and ambience that fit the active scene. *Autopilot* also plays them when a scene is activated or combat starts. |
 | Learn from what I play | world | Remember what you play on each scene and suggest it first next time. |
-| The director keeps the music going | world | When music the director picked ends, play the next best fit for the scene (not one heard lately) instead of the next track in its playlist. Music you start yourself follows its playlist. |
+| The director keeps the music going | world | When music the director picked ends, play the next best fit for the scene (not one heard lately) instead of the next track in its playlist; in a fight, the next fight track. Music you start yourself follows its playlist. |
 | True crossfade | world | Start the next track while the current one fades out, so playlists blend without a gap. |
 | Default fade (seconds) | world | Fade used when music or ambience without its own fade starts, stops or changes. Soundboard playlists never fade. 0 turns it off. |
 | Show what's playing | world | Briefly show the track name to everyone when a new music track starts. |

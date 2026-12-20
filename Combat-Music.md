@@ -23,7 +23,7 @@ When the director picks, it reads the encounter as it goes. In PF2e that's the t
 | **A boss is in the fight** (a foe two or more levels above the party) | Switches to boss music |
 | **Turning point** (the foes are down to a quarter of their hit points, or a lone foe is nearly dead) | Switches to heroic music to carry the finish |
 
-It only ever moves forward, never back down, and it keeps following the fight after a reload. Turn it off with *Combat music follows the fight*.
+It only ever moves forward, never back down, and it keeps following the fight after a reload. When a fight track the director picked ends, it plays another for the same stage, so the fight never falls silent. Turn it off with *Combat music follows the fight*.
 
 Which tracks count as combat, boss or heroic comes from their names and from [[how they sound|Track Analyzer]].
 

@@ -24,6 +24,8 @@ Beside **Play**:
 
 Time of day alone is never enough to pick an ambience: "it's night" won't put a ship's deck on an underground tunnel. Voices (chants, prayers, whispers) are only suggested as ambience in temple scenes, and a single character's quoted line never is; you can still play them yourself. When two layers fit equally, your own playlists come before Syrinscape.
 
+The suggestion never offers the music that's already playing: once you press Play, it moves on to another track.
+
 The arrow at the top right of the card shows or hides the details (why it fits, the alternatives). The card stays the way you leave it.
 
 ## Modes
@@ -36,7 +38,7 @@ The arrow at the top right of the card shows or hides the details (why it fits, 
 
 ## It keeps the music going
 
-When music the director picked (on Autopilot, or with *Play this music*) nears its end, the director fades into the next best fit for the scene instead of the next track in that playlist. It skips the track that's ending, the same file in other playlists, and the last few tracks it chose, so a long pack doesn't drift away from the scene or repeat itself. Music you start yourself, fight music, looping tracks and Syrinscape music still follow their own playlist. Turn this off with *The director keeps the music going*.
+When music the director picked (on Autopilot, or with *Play this music*) nears its end, the director fades into the next best fit for the scene instead of the next track in that playlist. It skips the track that's ending, the same file in other playlists, and the last few tracks it chose, so a long pack doesn't drift away from the scene or repeat itself. In a fight it does the same with fight music: when a fight track it picked ends, the next one fits how the fight stands, so a long fight never falls silent (unless you set up a combat playlist or soundscape, which carries the fight itself). Music you start yourself, looping tracks and Syrinscape music still follow their own playlist. Turn this off with *The director keeps the music going*.
 
 ## Soundscapes the director builds
 
