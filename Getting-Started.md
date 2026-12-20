@@ -5,7 +5,7 @@
 In Foundry's setup screen, open **Add-on Modules → Install Module** and paste this manifest URL:
 
 ```
-https://raw.githubusercontent.com/roileaf/sounder/main/module.json
+https://github.com/roileaf/sounder/releases/latest/download/module.json
 ```
 
 Enable **Sounder** in your world under **Manage Modules**.
