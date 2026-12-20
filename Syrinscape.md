@@ -24,7 +24,13 @@ Keep *Play Syrinscape inside Foundry* on to hear it in Foundry. It loads Syrinsc
 
 Syrinscape has no volume for a mood, only for each of its sounds. Sounder's **mood slider** turns every sound of the mood up or down from its own level, so a quiet bird stays quieter than the rain at any position.
 
-The **count and arrow** beside the mood's name fold out the sounds it plays, in the mini player and the mixer (closed at first, remembered per browser). The list keeps every sound the mood has played since it started, its one-shots too; the ones playing now are lit, checked every 5 seconds while the list is open. Each sound has its own slider, and the mood slider scales from where you set it. **At 0 a sound stops**; raising it plays it again. Turn the list off with *Show a Syrinscape mood's sounds*.
+The **count and arrow** beside the mood's name fold out the sounds it plays, in the mini player and the mixer (closed at first, remembered per browser). The list keeps every sound the mood has played since it started, its one-shots too; the ones playing now are lit, checked every 5 seconds while the list is open. Each sound has its own slider, and the mood slider scales from where you set it. **At 0 a sound stops**; raising it plays it again. Each sound also has its own **pause and play** button (shown with *Pause buttons on layers*): pause stops it and keeps its level, play brings it back at that level.
+
+Each browser remembers the sounds of its last 10 moods, so a sound you stopped is still listed after a reload and can be brought back. Starting the mood again plays all its sounds. Turn the list off with *Show a Syrinscape mood's sounds*.
+
+## Sample rings
+
+A ring before each of the mood's sounds runs round from one sample to the next, like the outline in Syrinscape's own player. It needs Syrinscape playing inside Foundry, by Sounder's player or by another module's (such as Syrinscape Control); the Syrinscape app doesn't tell Foundry when samples play. Turn the rings off with *Sample rings on a mood's sounds*.
 
 ## Pausing
 
