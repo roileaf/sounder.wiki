@@ -22,7 +22,9 @@ Beside **Play**:
 - **Headphones** plays the suggested music and ambience together, only for you, so you can hear it before the table does. Click again to stop; Play stops it too. Turn it off with *Preview suggestions*.
 - **Shuffle** steps to the director's next suggestion for the scene (another track and ambience) and wraps back to the best. While you're listening, the preview moves along with it. A new scene starts from the best again, and Autopilot always plays the best. Turn it off with *Another suggestion button*.
 
-Time of day alone is never enough to pick an ambience: "it's night" won't put a ship's deck on an underground tunnel.
+Time of day alone is never enough to pick an ambience: "it's night" won't put a ship's deck on an underground tunnel. Voices (chants, prayers, whispers) are only suggested as ambience in temple scenes, and a single character's quoted line never is; you can still play them yourself. When two layers fit equally, your own playlists come before Syrinscape.
+
+The arrow at the top right of the card shows or hides the details (why it fits, the alternatives). The card stays the way you leave it.
 
 ## Modes
 
