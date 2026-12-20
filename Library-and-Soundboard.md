@@ -7,6 +7,7 @@ Every sound you own is in one list: playlist tracks and, if you use it, [[Syrins
 ![The library](images/library.png)
 
 - **Filter** by kind (music, ambience, effects, Syrinscape moods), by source, and by tags. The tag chips show the most common tags; *+26* shows the rest.
+- The **sources** menu lists where the sounds come from, with how many each: your own playlists, Syrinscape, MGS, dScryb, then every module by name (from its compendiums, or its folder when it's off) and your sound folders. Pick one to see only its sounds.
 - **Search** by name, playlist or tag.
 - **Play** does the right thing for each kind: music becomes the music, ambience is added as a layer (the **+** button), effects play once for everyone.
 - **Headphones** preview a sound for you alone; nobody else hears it.
