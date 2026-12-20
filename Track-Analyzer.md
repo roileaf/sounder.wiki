@@ -13,7 +13,7 @@ The GM's browser listens to each playlist file **once**, in the background, whil
 | **Length** | The file's real length. Long loops never end up as spot effects. |
 | **Tempo** | Beats per minute, when there is a clear beat ("—" when there isn't). |
 | **Energy** | How loud it plays on average. |
-| **Mode** | Major, minor, or mixed. |
+| **Scale** | The mode on the keynote: Ionian (plain major), Aeolian (plain minor), or Dorian, Phrygian, Lydian, Mixolydian, Locrian, harmonic minor when one fits clearly better. Hover it for what that mode sounds like. |
 | **Key** | The musical key (C major, F♯ minor…). |
 | **How busy it is** | How often new notes and hits start. This is what tells fight music apart. |
 
@@ -39,7 +39,7 @@ When the [[director|The Director]] picks the next music track, one in the **same
 - **Listen again** measures every track again (for example after replacing files).
 - **Music / Ambience / Effects** and a search box.
 - **Mood chips** with how many tracks earned each mood; click one to see those tracks.
-- **Sortable columns**: track, length, BPM, energy, mode and key.
+- **Sortable columns**: track, length, BPM, energy, scale and key.
 - **Headphones** to preview a track for you alone.
 
 ## Good to know
