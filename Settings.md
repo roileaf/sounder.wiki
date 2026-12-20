@@ -82,4 +82,5 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | **Playlist ambience in the mini player** (per user) | on | Ambience from a scene's own playlist (or any looping or ambience-tagged track) shows in the mini player's Ambience block, with its volume. |
 | **Pause buttons on layers** (per user) | on | Each ambience layer in the mini player and the mixer gets a pause button. Paused Syrinscape sounds start over when played again. |
 | **Show a Syrinscape mood's sounds** (per user) | on | Under a playing mood, list its sounds, each with its own volume; the ones playing now are lit. |
+| **Library in columns** (per user) | on | A wide Sounder window shows the library in two or more columns. |
 | **Sample rings on a mood's sounds** (per user) | on | A ring beside each of a mood's sounds runs round from one sample to the next. Needs Syrinscape playing inside Foundry. |
