@@ -1,0 +1,55 @@
+# Settings
+
+Every feature has its own switch under **Game Settings → Sounder**. *World* settings apply to everyone; *client* settings only to the browser you set them in.
+
+![Sounder settings](images/settings.png)
+
+## Director and music
+
+| Setting | Scope | What it does |
+|---|---|---|
+| Director | world | *Suggest* shows the music and ambience that fit the active scene. *Autopilot* also plays them when a scene is activated or combat starts. |
+| Learn from what I play | world | Remember what you play on each scene and suggest it first next time. |
+| True crossfade | world | Start the next track while the current one fades out, so playlists blend without a gap. |
+| Default fade (seconds) | world | Fade used when music or ambience without its own fade starts, stops or changes. Soundboard playlists never fade. 0 turns it off. |
+| Show what's playing | world | Briefly show the track name to everyone when a new music track starts. |
+| Show what's playing (this device) | client | Turn off to hide the track name card on this device only. |
+| Listen to tracks | world | The GM's browser listens to each playlist file once to learn its tempo, key, length and mood. See [[Track Analyzer]]. |
+
+## Soundscapes and scenes
+
+| Setting | Scope | What it does |
+|---|---|---|
+| Spot effects | world | Play each soundscape's random spot effects. |
+| Place spot effects left and right | world | Play each spot effect from a random side, so the scene sounds wider. |
+| Suggest spot effects for new soundscapes | world | When you save the live mix as a soundscape, add a few short effects from your library that fit it. |
+| Soundscapes follow the scene | world | When a scene is activated, play the soundscape linked to it. |
+| Silence scenes without a soundscape | world | When a scene with no linked soundscape is activated (and the director doesn't pick something), stop the current ambience. |
+| Area soundscapes | world | Regions with the *Sounder: soundscape* behavior play while the party is inside. See [[Area Soundscapes]]. |
+| Journal links | world | Turn `@Sounder[…]` in journal pages into play buttons. See [[Journal Links]]. |
+
+## Combat
+
+| Setting | Scope | What it does |
+|---|---|---|
+| Combat audio | world | When combat starts, switch to the combat soundscape (or, with the director on, the best combat music), and bring the previous audio back when it ends. |
+| Combat music follows the fight | world | Lighter or heavier music by the encounter's threat, boss music for a much stronger foe, heroic music when the foes are nearly beaten. See [[Combat Music]]. |
+
+## Syrinscape
+
+| Setting | Scope | What it does |
+|---|---|---|
+| Syrinscape | world | Browse and play your Syrinscape Online moods and elements from Sounder. |
+| Syrinscape auth token | client | From syrinscape.com/account/auth-token. Stored only in this browser, never sent to players. |
+| Play Syrinscape inside Foundry | world | Load Syrinscape's official web player so everyone hears Syrinscape in Foundry. Turn off if your table uses the Syrinscape app. |
+| Let the director pick Syrinscape sounds | world | The director may suggest Syrinscape music and ambience alongside your playlists. |
+| Soundscape music over Syrinscape mood music | world | When a soundscape with music starts a mood, stop the mood's own music. |
+| Syrinscape genres | world | Which parts of the Syrinscape library show up in Sounder. |
+
+## Interface
+
+| Setting | Scope | What it does |
+|---|---|---|
+| Sounder button in Playlists | world | Add a button that opens Sounder to the top of the Playlists sidebar. |
+| Mini player | client | A small floating player for running sessions. See [[Mini Player]]. |
+| Faster playlist sidebar | client | Foundry redraws the whole playlist sidebar on every play, stop and fade, which stutters with many playlists. When on, the redraw waits until the Playlists tab is opened. |
