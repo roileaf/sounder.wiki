@@ -50,6 +50,16 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | Soundscape music over Syrinscape mood music | world | When a soundscape with music starts a mood, stop the mood's own music. |
 | Syrinscape genres | world | Which parts of the Syrinscape library show up in Sounder. |
 
+## Other sound modules
+
+| Setting | Scope | What it does |
+|---|---|---|
+| Playlists in compendiums | world | List the tracks in playlist compendiums of content modules without importing them. A music track's playlist is imported once, the first time it plays. See [[Other Sound Modules]]. |
+| Michael Ghelfi Studios (MGS Toolbox) | world | Your MGS effects join the library, played for everyone by MGS Toolbox; MGS tracks get the catalogue's keywords and moods as tags. |
+| dScryb | world | With the dScryb module, the dScryb music, ambience and effects your account owns join the library. Sounder's music stops dScryb's. A spot effect can also name a dScryb effect: `dscryb:Sword Clash`. |
+| Sound modules' folders | world | List the files of Soundbrett, PF2e Creature Sounds, SoundFx Library and Moulinette downloads, when installed. |
+| Extra sound folders | world | More folders of sound files to list, separated by commas or semicolons. |
+
 ## Interface
 
 | Setting | Scope | What it does |

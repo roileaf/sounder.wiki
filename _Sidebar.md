@@ -12,6 +12,7 @@
 - [[Combat Music]]
 - [[Track Analyzer]]
 - [[Syrinscape]]
+- [[Other Sound Modules]]
 - [[Area Soundscapes]]
 - [[Journal Links]]
 - [[Importing from Playlist Plus]]

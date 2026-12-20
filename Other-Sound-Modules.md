@@ -1,0 +1,77 @@
+# Other Sound Modules
+
+Sounder works with the sound modules people already use. You don't need any of them. Each one has its own switch in the [[Settings]], all on by default, and a change takes effect after a reload.
+
+## Playlist compendiums
+
+Many content modules ship their music as playlist compendiums. Michael Ghelfi Studios' packs and Baileywiki do, and so do most music packs. Sounder reads those compendiums and lists their tracks next to your own playlists. Nothing is imported just to list them.
+
+- Ambience layers and spot effects play straight from the pack.
+- A music track has to stream from a world playlist. The first time one plays, Sounder imports its playlist into a **Sounder · imported sounds** folder, then keeps using that copy.
+- A file you already have in a world playlist is listed only once.
+
+Setting: *Playlists in compendiums*.
+
+## MGS Toolbox (Michael Ghelfi Studios)
+
+With MGS Toolbox installed and connected to your Michael Ghelfi Studios account:
+
+- **MGS effects** you own join the library as effects. They can be soundboard pads, spot effects in a soundscape and creature sounds. MGS Toolbox streams each one to the whole table.
+- **MGS tracks** that you downloaded, or that play from the MGS soundboard, get the catalogue's keywords and moods as tags, so the director picks them better.
+
+MGS effects have no listening first on your own computer. The headphones button tells you so instead.
+
+Setting: *Michael Ghelfi Studios (MGS Toolbox)*.
+
+## Sound folders
+
+Some modules keep their sounds in folders rather than playlists. Sounder lists the files from these modules when they're installed:
+
+| Module | Folder |
+|---|---|
+| Soundbrett | its *Sound directory* setting, with Soundbrett's own names and tags |
+| PF2e Creature Sounds | `modules/pf2e-creature-sounds/sounds` (about 2,800 creature takes) |
+| SoundFx Library | `modules/soundfxlibrary` |
+| Moulinette | `moulinette/sounds` |
+
+Add your own folders under *Extra sound folders*, separated by commas or semicolons. Subfolders are included.
+
+- Short files become effects, and files in a *Loops* folder become ambience.
+- Numbered takes are named for their creature and what it does: "Rat Attack", "Owlbear Death", "Kobold Hurt". That lets them match the [[creatures on your scene|The Director]].
+- A music file gets an entry in a **Sounder · music from other sources** playlist the first time it plays as music.
+- Each browser remembers its last scan, and Sounder scans again when a folder or module version changes.
+- Sounder doesn't listen to these folders' effects, which keeps the [[Track Analyzer]] quick. It does listen to their loops and music.
+
+Settings: *Sound modules' folders*, *Extra sound folders*.
+
+## dScryb
+
+With the dScryb module, the dScryb music, ambience and sound effects your account owns join Sounder's library. They're tagged from dScryb's own names and tags, so:
+
+- the director can suggest and play them for a scene;
+- soundscapes can use them as music, layers and spot effects, and so can the soundboard;
+- dScryb effects count as creature sounds ("Wolf Howl" for a wolf on the scene).
+
+They stream from dScryb's server to every player, the same way dScryb plays them. Sounder doesn't listen to them in the [[Track Analyzer]], since there are thousands. dScryb's own names, tags and lengths describe them instead.
+
+- A dScryb music track plays as music the first time it's picked: Sounder gives it an entry in a **Sounder · music from other sources** playlist.
+- When Sounder starts music, it stops the music dScryb is playing, so you never hear two tracks at once. dScryb's ambience and Essentials keep playing.
+- Both modules can switch the music when combat starts. If both are on, Sounder reminds you at load to turn one off: dScryb's *Combat music* setting, or Sounder's *Combat audio*.
+- A spot effect can also name a dScryb effect, one per line among its sources, and dScryb plays it for everyone:
+
+  ```
+  dscryb:Sword Clash
+  dscryb:dragon
+  ```
+
+  Names ignore capitals, and part of a name plays an effect whose name contains it.
+
+Setting: *dScryb*.
+
+## Moulinette Soundboards
+
+Moulinette's pads play through world playlists, so Sounder already sees them. Nothing to set up.
+
+## Monk's Sound Enhancements
+
+Monk's Sound Enhancements lets you give an actor its own sound. When you select that actor's token, its sound leads the **Creatures here** row of the [[Mini Player]].
