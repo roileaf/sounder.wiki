@@ -20,3 +20,7 @@ It has no title bar, so it sits under a clock or calendar widget like a panel of
 - **Quick effects**: one-tap spot effects of the soundscape playing.
 - **The director's pick** when a new scene is activated, with a button to play it.
 - Buttons to open the full window and to fade out everything.
+
+## Creature sounds
+
+The **Creatures here** row lists sounds for the creatures on the scene, from your playlists and Syrinscape. Select a creature's token and it shows only that creature's sounds. Press the headphones to listen first (only you hear it), then the sound's name to play it for the whole table. Turn the row off with *Creature sounds in the mini player*. See [[The Director]] for how creatures are matched to sounds.

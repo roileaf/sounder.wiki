@@ -65,3 +65,4 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | **Director builds soundscapes** | on | The director can build a soundscape per biome and reuse it; Autopilot plays it by itself. |
 | **Creature sounds** | on | Built soundscapes get spot effects for the visible creatures on the scene. Edit the word links under *Creature sounds* (button above the settings). |
 | **Music fits the moment** | on | Outside combat, quiet scenes avoid loud, busy music. |
+| **Creature sounds in the mini player** (per user) | on | The mini player lists creature sounds to listen to and play by hand. |
