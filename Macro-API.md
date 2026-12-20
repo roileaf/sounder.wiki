@@ -53,3 +53,10 @@ sounder.syrinscape.stopAll();       // stop all Syrinscape sounds
 sounder.syrinscape.toggleMood(uuid);
 sounder.syrinscape.reload();        // fetch the Syrinscape library again
 ```
+
+```js
+const sounder = game.modules.get("sounder").api;
+await sounder.buildSceneSoundscape();          // build (or reuse) the director's soundscape for this place and play it
+await sounder.buildSceneSoundscape({ play: false }); // just build or update it
+sounder.creatureSounds();                      // open the creature sounds window
+```

@@ -57,3 +57,11 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | Sounder button in Playlists | world | Add a button that opens Sounder to the top of the Playlists sidebar. |
 | Mini player | client | A small floating player for running sessions. See [[Mini Player]]. |
 | Faster playlist sidebar | client | Foundry redraws the whole playlist sidebar on every play, stop and fade, which stutters with many playlists. When on, the redraw waits until the Playlists tab is opened. |
+
+## Director
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Director builds soundscapes** | on | The director can build a soundscape per biome and reuse it; Autopilot plays it by itself. |
+| **Creature sounds** | on | Built soundscapes get spot effects for the visible creatures on the scene. Edit the word links under *Creature sounds* (button above the settings). |
+| **Music fits the moment** | on | Outside combat, quiet scenes avoid loud, busy music. |

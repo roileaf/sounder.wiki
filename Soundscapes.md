@@ -27,6 +27,15 @@ Name, icon, music and fade at the top; then the ambience layers, each with a lev
 
 Each spot effect lists one or more files (one per line; wildcards like `sounds/birds/*.ogg` work; Syrinscape one-shots go in as `syrinscape:e:1234`). Set how often it fires (*every 30 to 90 seconds*), its volume, and how far left and right it may sound.
 
+### Adding sounds from the Sounder window
+
+Keep the Sounder window open next to the editor:
+
+- **Drag** any sound from the Library or Soundboard tab onto the editor. Drop it on a **spot effect** to add it as another file of that effect, on a **layer** to replace its file, on **Add spot effect** or **Add layer** to make a new one, or on **Music** to set the soundscape's track. Sounds from Foundry's own playlist sidebar drop the same way.
+- Or click the **+** on a sound while an editor is open: effects become a new spot effect, ambience a new layer, music the soundscape's track. With several editors open, it adds to the one you used last.
+
+Syrinscape one-shots can be spot effects; layers and music need a file.
+
 ## The card buttons
 
 On each soundscape card, from left to right:
