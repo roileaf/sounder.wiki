@@ -42,7 +42,7 @@ The **Creature sounds** window (paw button, or the module settings) shows each c
 
 ## It learns
 
-What you play on a scene is remembered, so next time it comes first. Turn this off with *Learn from what I play*.
+What you play on a scene is remembered, so next time it comes first. Fight music only counts toward that scene's fights, and calm music only toward its calm moments, so a combat track isn't suggested once the fight is over. Turn this off with *Learn from what I play*.
 
 ## It listens
 

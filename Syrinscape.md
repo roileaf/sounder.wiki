@@ -20,6 +20,16 @@ Sounder talks to **Syrinscape Online** directly. No other module is needed.
 
 Keep *Play Syrinscape inside Foundry* on to hear it in Foundry. It loads Syrinscape's official web player from syrinscape.com, and everyone joins the GM's Syrinscape session. If your table uses the Syrinscape app instead, turn it off. When another Syrinscape module is active, Sounder leaves playback to it.
 
+## Mood volume and its sounds
+
+Syrinscape has no volume for a mood, only for each of its sounds. Sounder's **mood slider** turns every sound of the mood up or down from its own level, so a quiet bird stays quieter than the rain at any position.
+
+The **count and arrow** beside the mood's name fold out the sounds it plays, in the mini player and the mixer (closed at first, remembered per browser). The list keeps every sound the mood has played since it started, its one-shots too; the ones playing now are lit, checked every 5 seconds while the list is open. Each sound has its own slider, and the mood slider scales from where you set it. **At 0 a sound stops**; raising it plays it again. Turn the list off with *Show a Syrinscape mood's sounds*.
+
+## Pausing
+
+Syrinscape can only stop and play, so pausing a mood or a loop stops it but keeps it listed. Playing it again starts it over; a mood gets its slider level back once its sounds are running.
+
 ## Mood music
 
 Syrinscape moods often bring their own music. When a soundscape that has its own music starts a mood, Sounder stops the mood's music elements so only one music plays (*Soundscape music over Syrinscape mood music*).

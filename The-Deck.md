@@ -10,7 +10,9 @@ One track at a time, with play/pause, skip, stop, a seek bar you click to jump, 
 
 ## Ambience
 
-A soundscape or a live mix of looping layers. You get a master level and a level per layer, and every layer can be removed for the moment (the saved soundscape keeps it). The **bookmark** button saves the live mix as a soundscape and can link it to the scene.
+A soundscape or a live mix of looping layers. You get a master level and a level per layer. Every layer can be **paused** (it fades out but stays listed, and play brings it back at its level) or removed for the moment (the saved soundscape keeps it). Pause buttons can be turned off with *Pause buttons on layers*.
+
+A Syrinscape mood gets a volume slider, and the count beside its name folds out the sounds it plays. See [[Syrinscape]]. The **bookmark** button saves the live mix as a soundscape and can link it to the scene.
 
 ## The chips below
 

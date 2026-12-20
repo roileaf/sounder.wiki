@@ -15,8 +15,9 @@ It has no title bar, so it sits under a clock or calendar widget like a panel of
 ## What it shows
 
 - **Music**: the track, play/pause, skip and volume.
-- **Ambience**: the soundscape playing. Click the layer count to fold out each layer with its own volume slider, and remove a layer for the moment.
-- **Also playing**: playlist tracks playing outside Sounder, each with volume and stop, so nothing plays that you can't control.
+- **Ambience**: the soundscape playing. Click the layer count to fold out each layer with its own volume slider. Each layer can be **paused** (it stays listed, dimmed, and comes back at its level) or removed for the moment. A Syrinscape mood has its own volume slider and can fold out its sounds; see [[Syrinscape]].
+- **Playlist ambience**: ambience a scene's own playlist plays, and looping or ambience-tagged playlist tracks, sit in the Ambience block with their volume. The ambience stop button stops them too. Turn this off with *Playlist ambience in the mini player*.
+- **Also playing**: the other playlist tracks playing outside Sounder (a soundboard, extra music), each with volume and stop, so nothing plays that you can't control.
 - **Quick effects**: one-tap spot effects of the soundscape playing.
 - **The director's pick** when a new scene is activated, with a button to play it.
 - Buttons to open the full window and to fade out everything.
