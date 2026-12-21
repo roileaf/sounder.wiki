@@ -13,6 +13,7 @@ sounder.toggle();      // open or close the Sounder window
 sounder.open();        // open it
 sounder.mini();        // open or close the mini player
 sounder.analyzer();    // open or close the track analyzer
+sounder.findBrokenSounds(); // look for missing sound files
 ```
 
 ## Soundscapes

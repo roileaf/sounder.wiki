@@ -2,6 +2,8 @@
 
 Every feature has its own switch under **Game Settings → Sounder**. *World* settings apply to everyone; *client* settings only to the browser you set them in.
 
+On the settings page they are sorted into folding groups: Director, Music and volume, Combat, Scenes and soundscapes, Windows and buttons, Where sounds come from, and Syrinscape. Searching opens the groups with a match.
+
 ![Sounder settings](images/settings.png)
 
 ## Director and music
@@ -14,11 +16,12 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | The director keeps the music going | world | When music the director picked ends, play the next best fit for the scene (not one heard lately) instead of the next track in its playlist; in a fight, the next fight track. Music you start yourself follows its playlist. |
 | True crossfade | world | Start the next track while the current one fades out, so playlists blend without a gap. |
 | Default fade (seconds) | world | Fade used when music or ambience without its own fade starts, stops or changes. Soundboard playlists never fade. 0 turns it off. |
+| Show why music plays | world | The Sounder window and the mini player say what started the music. See [[The Deck]]. |
 | Show what's playing | world | Briefly show the track name to everyone when a new music track starts. |
 | Show what's playing (this device) | client | Turn off to hide the track name card on this device only. |
 | Listen to tracks | world | The GM's browser listens to each playlist file once to learn its tempo, key, length and mood. See [[Track Analyzer]]. |
-| Even out track volume | world | Plays loud music and ambience softer, by how loud they were heard. Nothing ever plays louder than you set it. |
-| Skip silence at start and end | world | Music and ambience start where the sound begins, end where it stops, and loop without dead air. |
+| Even out track volume | world | Plays loud music, ambience and soundscape layers softer, by how loud they were heard. Nothing ever plays louder than you set it. |
+| Skip silence at start and end | world | Music, ambience and soundscape layers start where the sound begins, end where it stops, and loop without dead air. |
 | Keep music out of ambience | world | Ambience files with music in them are marked, and the director never picks them as ambience. |
 | Start combat music at its peak | world | The director starts a slow-building combat track where it reaches full strength. Also switchable in the [[Track Analyzer]]. |
 
@@ -56,6 +59,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 
 | Setting | Scope | What it does |
 |---|---|---|
+| Broken sound finder | world | Adds *Find broken sounds* to the Sounder window's menu. See [[Troubleshooting]]. |
 | Playlists in compendiums | world | List the tracks in playlist compendiums of content modules without importing them. A music track's playlist is imported once, the first time it plays. See [[Other Sound Modules]]. |
 | Tabletop RPG Music tags | world | Tabletop RPG Music tracks get the composer's own scene, type and mood tags, read from the Filter & Importer module's data. |
 | Ivan Duch's tags | world | Tracks from Ivan Duch's music packs get the composer's own mood, place, activity and theme tags; his factions and music styles become search words. See [[Other Sound Modules]]. |
@@ -79,6 +83,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 |---|---|---|
 | **Director builds soundscapes** | on | The director can build a soundscape per biome and reuse it; Autopilot plays it by itself. |
 | **Creature sounds** | on | Built soundscapes get spot effects for the visible creatures on the scene. Edit the word links under *Creature sounds* (button above the settings). |
+| **Never suggest this** | on | A button beside the director's Play keeps sounds out of its picks, on one scene or everywhere. Turned off, the list is kept but not used. See [[The Director]]. |
 | **Music fits the moment** | on | Outside combat, quiet scenes avoid loud, busy music. |
 | **Creature sounds in the mini player** (per user) | on | The mini player lists creature sounds to listen to and play by hand. |
 | **Only creatures in the fight** (per user) | on | During a fight, that list shows only the creatures in initiative, not everyone on the scene. |

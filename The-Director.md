@@ -21,6 +21,15 @@ One music track and up to two ambience layers that complement each other: a seco
 Beside **Play**:
 - **Headphones** plays the suggested music and ambience together, only for you, so you can hear it before the table does. Click again to stop; Play stops it too. Turn it off with *Preview suggestions*.
 - **Shuffle** steps to the director's next suggestion for the scene (another track and ambience) and wraps back to the best. While you're listening, the preview moves along with it. A new scene starts from the best again, and Autopilot always plays the best. Turn it off with *Another suggestion button*.
+- **Never suggest this** (the 🚫 button; open the card's details if it shows as one line) keeps a sound out of the director's picks, on this scene or everywhere.
+
+## Never suggest this
+
+Choose which of the suggested sounds to leave out, and where. The director then skips them in its suggestions, on Autopilot, in fight music and in the soundscapes it builds. It goes by file, so a track stays out whichever playlist it's in. You can still play it yourself.
+
+*Never suggest* in the Sounder window's menu lists everything left out; tick a sound to let it back in. A soundscape the director built earlier plays without a sound you left out since, and the saved soundscape stays as it is. Turn this off with *Never suggest this*; the list is kept.
+
+## How it chooses
 
 Time of day alone is never enough to pick an ambience: "it's night" won't put a ship's deck on an underground tunnel. Voices (chants, prayers, whispers) are only suggested as ambience in temple scenes, and a single character's quoted line never is; you can still play them yourself. When two layers fit equally, your own playlists come before Syrinscape.
 

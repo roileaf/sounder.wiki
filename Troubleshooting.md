@@ -6,6 +6,12 @@ That was the old manifest link, which stopped working because Sounder's releases
 **The director suggests something odd for my scene.**
 Look at the chips under the scene name: that's what it understood. Rename the scene or its folder to say what it is ("Cave – lower level"), or fix the tags of the tracks it picks by hand (the tag button on a library row).
 
+**The director keeps suggesting a track I don't want.**
+Press the 🚫 button beside the suggestion and choose this scene or everywhere. See [[The Director]].
+
+**A soundscape or playlist has gone partly silent.**
+Open the Sounder window's menu and choose *Find broken sounds*. It looks for every file your playlists and soundscapes use and lists the ones that are gone, with a button that opens each playlist or soundscape using them, so you can pick the file again. It changes nothing by itself. Files on other websites can't always be checked; it tells you how many.
+
 **A track has the wrong mood.**
 Open the [[Track Analyzer]] and check what was heard. Tags from the name always win over what was heard, so the quickest fix is the track's tags: your choice replaces the automatic tags everywhere.
 

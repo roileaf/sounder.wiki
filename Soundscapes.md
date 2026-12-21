@@ -6,7 +6,7 @@ A soundscape is a whole place in sound: a misty swamp, a busy tavern, a manor in
 
 ## What's in one
 
-- **Ambience layers**: looping sounds that play together, each at its own level (wind, rain, a crackling fire).
+- **Ambience layers**: looping sounds that play together, each at its own level (wind, rain, a crackling fire). Loud ones are turned down and silence at a file's ends is skipped, so loops have no gap, once Sounder has listened to the file. Files longer than about 10 minutes loop whole.
 - **Spot effects**: short sounds at random times, each from a random side (a bird call, a wolf howl, distant thunder).
 - **Music**: a track or a whole playlist. It fades out whatever music was playing.
 - **Syrinscape**: a mood and looping elements, saved from the live mix.

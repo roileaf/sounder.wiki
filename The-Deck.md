@@ -6,7 +6,9 @@ The top of the Sounder window shows what the table hears.
 
 ## Music
 
-One track at a time, with play/pause, skip, loop, stop, a seek bar you click to jump, and a volume slider. The **loop** button (lit while on) makes the track start over instead of moving on; it's Foundry's own repeat, so the playlist shows it too, and the director leaves a looping track alone. Loop stays the way you have it: when a track ends without looping, the next one starts with loop off too, even if its pack ships it set to repeat. Once you press the button, the next tracks follow your choice. Sounder never turns loop on unless you press it. Hide it with *Loop button*. Switching music **crossfades**: the old track fades out while the new one fades in. The badge next to *Music* tells you why it's playing (here: *Combat*).
+One track at a time, with play/pause, skip, loop, stop, a seek bar you click to jump, and a volume slider. The **loop** button (lit while on) makes the track start over instead of moving on; it's Foundry's own repeat, so the playlist shows it too, and the director leaves a looping track alone. Loop stays the way you have it: when a track ends without looping, the next one starts with loop off too, even if its pack ships it set to repeat. Once you press the button, the next tracks follow your choice. Sounder never turns loop on unless you press it. Hide it with *Loop button*. Switching music **crossfades**: the old track fades out while the new one fades in.
+
+**Why it plays.** Beside the word *Music* you see what started the track: you picked it, you took the director's suggestion, the director picked it (with the scene's tags it matched), a fight began, a soundscape brought it, or its playlist moved on. Point at it to read the whole line. Turn it off with *Show why music plays*.
 
 ## Ambience
 
