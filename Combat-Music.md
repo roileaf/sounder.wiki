@@ -23,7 +23,11 @@ When the director picks, it reads the encounter as it goes. In PF2e that's the t
 | **A boss is in the fight** (a foe two or more levels above the party) | Switches to boss music |
 | **Turning point** (the foes are down to a quarter of their hit points, or a lone foe is nearly dead) | Switches to heroic music to carry the finish |
 
-It only ever moves forward, never back down, and it keeps following the fight after a reload. When a fight track the director picked ends, it plays another for the same stage, so the fight never falls silent. Turn it off with *Combat music follows the fight*.
+It only ever moves forward, never back down, and it keeps following the fight after a reload. When a fight track the director picked ends, it plays another for the same stage, so the fight never falls silent. Each stage goes through **12 tracks** (when your library has that many) before one comes round again. Turn it off with *Combat music follows the fight*.
+
+If you stop the music during a fight, it stays off: a new stage doesn't start it again.
+
+When a fight starts or reaches its next stage, the old track cuts into a fading echo and the new one comes in fast. See *DJ transitions* on [[The Deck]].
 
 Which tracks count as combat, boss or heroic comes from their names and from [[how they sound|Track Analyzer]].
 

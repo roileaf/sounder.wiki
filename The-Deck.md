@@ -8,6 +8,8 @@ The top of the Sounder window shows what the table hears.
 
 One track at a time, with play/pause, skip, loop, stop, a seek bar you click to jump, and a volume slider. The **loop** button (lit while on) makes the track start over instead of moving on; it's Foundry's own repeat, so the playlist shows it too, and the director leaves a looping track alone. Loop stays the way you have it: when a track ends without looping, the next one starts with loop off too, even if its pack ships it set to repeat. Once you press the button, the next tracks follow your choice. Sounder never turns loop on unless you press it. Hide it with *Loop button*. Switching music **crossfades**: the old track fades out while the new one fades in.
 
+**DJ transitions.** When one track takes over from another, the old one is muffled as it leaves while the new one opens up. When a fight starts or reaches its next stage, the old track cuts into a fading echo, timed to its beat, and the new one comes in fast. They last as long as your crossfade and need a fade of at least a second. Stopping, pausing, ambience and Syrinscape music are left alone. Turn it off with *DJ transitions*.
+
 **Why it plays.** Beside the word *Music* you see what started the track: you picked it, you took the director's suggestion, the director picked it (with the scene's tags it matched), a fight began, a soundscape brought it, or its playlist moved on. Point at it to read the whole line. Turn it off with *Show why music plays*.
 
 ## Ambience
@@ -21,7 +23,7 @@ A Syrinscape mood gets a volume slider, and the count beside its name folds out 
 - **Syrinscape**: what Syrinscape is playing, with its own volume and stop buttons. See [[Syrinscape]].
 - **Combat**: which music plays when a fight starts. Click it to choose. See [[Combat Music]].
 - **Mini player** (the two-windows icon): opens the [[Mini Player]].
-- **Fade out all**: stops everything, Syrinscape included, with a fade.
+- **Fade out all**: stops everything, Syrinscape included, with a fade. The track you stopped stays on the deck, ready to play again; if the director had picked it, the director goes on choosing what follows.
 
 ## Now playing card
 

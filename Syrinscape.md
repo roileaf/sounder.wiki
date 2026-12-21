@@ -15,6 +15,7 @@ Sounder talks to **Syrinscape Online** directly. No other module is needed.
 - **Previews** play one of an element's samples in your browser only; nothing reaches the table.
 - Soundscapes can hold a Syrinscape mood and elements, and spot effects can fire Syrinscape one-shots.
 - Syrinscape music always goes in the **music** slot, never among the ambience layers.
+- Its effects keep their own loudness, because Sounder can't measure them. If they sound louder or softer than your own creature sounds, adjust the one-shots slider in the Syrinscape panel; it affects all Syrinscape one-shots.
 
 ## Hearing it in Foundry
 

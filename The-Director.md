@@ -33,7 +33,9 @@ Choose which of the suggested sounds to leave out, and where. The director then 
 
 Time of day alone is never enough to pick an ambience: "it's night" won't put a ship's deck on an underground tunnel. Voices (chants, prayers, whispers) are only suggested as ambience in temple scenes, and a single character's quoted line never is; you can still play them yourself. When two layers fit equally, your own playlists come before Syrinscape.
 
-The suggestion never offers the music that's already playing: once you press Play, it moves on to another track.
+**Once you use a suggestion it goes quiet.** After you press Play, or the director starts music itself, the suggestion goes away until the scene changes, a fight starts or ends, or the music stops. To see another sooner, press **Shuffle** in the main window, or skip the track. Turn this off with *Quiet once a suggestion plays*.
+
+The suggestion leaves out what you already used: music played lately comes back only when nothing else fits. While the ambience playing fits the scene it stays, and only new music is suggested; Shuffle still steps to other ambience.
 
 The arrow at the top right of the card shows or hides the details (why it fits, the alternatives). The card stays the way you leave it.
 
@@ -59,18 +61,20 @@ When music the director picked (on Autopilot, or with *Play this music*) nears i
 
 When the scene names a place (forest, swamp, cave, city…), the director can build a whole soundscape for it: fitting music, up to two ambience layers, spot effects for the place, and sounds for the **creatures** on the scene. Press **Build** in the director panel or the mini player. It is saved once per biome ("Forest · Night", "Swamp · Rain") and reused whenever you're in such a place again; edit it like any soundscape and the director keeps your version. On Autopilot it builds and plays by itself.
 
-**Creature sounds.** Sounder reads each visible creature's name and its type or traits, in any game system (PF2e and SF2e traits, D&D 5e types such as "fiend (demon)", plain fields elsewhere). Traits count more than names, and a narrow trait more than a broad one. It then finds effects voiced by them in your playlists and in Syrinscape: a wolf howls, a boggard croaks, a Shadow hisses like a specter. A Syrinscape one-shot named only "Growl 2" counts when its soundset names the creature. Attacks, deaths and spells are left out, and so are hidden tokens, so a sound never gives an ambush away. Place or reveal a creature mid-session and its sounds join the playing soundscape within a moment.
+**Creature sounds.** Sounder reads each visible creature's name and its type or traits, in any game system (PF2e and SF2e traits, D&D 5e types such as "fiend (demon)", plain fields elsewhere). Traits count more than names, and a narrow trait more than a broad one. It then finds effects voiced by them in your playlists and in Syrinscape (when they fit equally, your own files come first): a wolf howls, a boggard croaks, a Shadow hisses like a specter. A Syrinscape one-shot named only "Growl 2" counts when its soundset names the creature. Attacks, deaths and spells are left out, and so are hidden tokens, so a sound never gives an ambush away. Place or reveal a creature mid-session and its sounds join the playing soundscape within a moment.
 
 The **Creature sounds** window (paw button, or the module settings) shows each creature on the scene, the words Sounder read from it, and the sounds it would get, with a preview. Below is the table that links your system's words to how sounds are named (Syrinscape uses D&D names): `boggard → frog, croak`, `fiend → demon, devil`. Change any row, add your own, or click a creature's unlinked word to start one.
 
 **In the mini player.** A *Creatures here* row lists sounds for the creatures on the scene. Select a creature's token and it narrows to that creature's sounds (hidden tokens too, since you picked them). Each sound has a headphones button to **listen first** (only you hear it) and a button to **play it for everyone**; sounds with several variants pick one at random each time.
 
+**One loudness.** Creature sounds play about equally loud, whichever pack they come from: the ones you play by hand and the ones the director adds to a soundscape, where the effect's own volume still counts on top. Syrinscape's audio can't be measured, so its sounds keep their level; see [[Syrinscape]]. Turn this off with *Even out creature sounds*.
+
 **Music that fits the moment.** Outside combat the director avoids loud, busy tracks for quiet scenes (night, calm, sad, mystery), going by how each track was heard to sound.
 
 ## It learns
 
-What you play on a scene is remembered, so next time it comes first. Fight music only counts toward that scene's fights, and calm music only toward its calm moments, so a combat track isn't suggested once the fight is over. Turn this off with *Learn from what I play*.
+What you play on a scene is remembered, so next time it comes first. Fight music only counts toward that scene's fights, and calm music only toward its calm moments, so a combat track isn't suggested once the fight is over. In a fight it only breaks ties, so a favourite doesn't win at every stage. Turn this off with *Learn from what I play*.
 
 ## It listens
 
-Music also gets mood tags from how it **sounds**, not only from its name, and the director prefers a next track in the same or a neighbouring **key** as what's playing, so changes sound smooth. See [[Track Analyzer]].
+Music also gets mood tags from how it **sounds**, not only from its name, and the director prefers a next track in the same or a neighbouring **key** as what's playing, and with a similar **tempo**, so changes sound smooth. Turn the tempo part off with *Match the tempo*. See [[Track Analyzer]].

@@ -16,6 +16,8 @@ On the settings page they are sorted into folding groups: Director, Music and vo
 | The director keeps the music going | world | When music the director picked ends, play the next best fit for the scene (not one heard lately) instead of the next track in its playlist; in a fight, the next fight track. Music you start yourself follows its playlist. |
 | True crossfade | world | Start the next track while the current one fades out, so playlists blend without a gap. |
 | Default fade (seconds) | world | Fade used when music or ambience without its own fade starts, stops or changes. Soundboard playlists never fade. 0 turns it off. |
+| DJ transitions | world | The old track is muffled as it leaves while the new one opens up; when a fight starts or turns, it cuts into a fading echo. See [[The Deck]]. |
+| Match the tempo | world | Among tracks that fit about equally, the director prefers one about as fast as the music playing. |
 | Show why music plays | world | The Sounder window and the mini player say what started the music. See [[The Deck]]. |
 | Show what's playing | world | Briefly show the track name to everyone when a new music track starts. |
 | Show what's playing (this device) | client | Turn off to hide the track name card on this device only. |
@@ -83,6 +85,8 @@ On the settings page they are sorted into folding groups: Director, Music and vo
 |---|---|---|
 | **Director builds soundscapes** | on | The director can build a soundscape per biome and reuse it; Autopilot plays it by itself. |
 | **Creature sounds** | on | Built soundscapes get spot effects for the visible creatures on the scene. Edit the word links under *Creature sounds* (button above the settings). |
+| **Even out creature sounds** | on | Creature sounds play about equally loud, whichever pack they come from. Syrinscape's keep their own level. |
+| **Quiet once a suggestion plays** | on | After a suggestion is used, no new one shows until the scene changes, a fight starts or ends, or the music stops. |
 | **Never suggest this** | on | A button beside the director's Play keeps sounds out of its picks, on one scene or everywhere. Turned off, the list is kept but not used. See [[The Director]]. |
 | **Music fits the moment** | on | Outside combat, quiet scenes avoid loud, busy music. |
 | **Creature sounds in the mini player** (per user) | on | The mini player lists creature sounds to listen to and play by hand. |

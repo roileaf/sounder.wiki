@@ -45,6 +45,8 @@ Hover a row and click the **copy icon** at its end: the analyzer lists the track
 
 When the [[director|The Director]] picks the next music track, one in the **same or a neighbouring key** as what's playing wins a close call, so changes between tracks sound smooth. Neighbouring keys follow the Camelot wheel: the relative major or minor, or a fifth up or down. In the analyzer, keys that match the music playing now are highlighted. Key never beats fitting the scene: it only breaks ties.
 
+**Tempo** works the same way: a track about as fast as the one playing (or at double or half its speed) wins a close call. Tracks without a clear beat are left out of this. Turn it off with *Match the tempo* in the [[Settings]].
+
 ## Opening it
 
 - The **⋮** menu in the Sounder window's title bar → **Track analyzer**.
