@@ -24,4 +24,4 @@ It has no title bar, so it sits under a clock or calendar widget like a panel of
 
 ## Creature sounds
 
-The **Creatures here** row lists sounds for the creatures on the scene, from your playlists and Syrinscape. Select a creature's token and it shows only that creature's sounds. Press the headphones to listen first (only you hear it), then the sound's name to play it for the whole table. Turn the row off with *Creature sounds in the mini player*. See [[The Director]] for how creatures are matched to sounds.
+The **Creatures here** row lists sounds for the creatures on the scene, from your playlists and Syrinscape. During a fight it becomes **Creatures in the fight** and lists only the creatures in initiative (turn that off with *Only creatures in the fight*). Select a creature's token and it shows only that creature's sounds. Press the headphones to listen first (only you hear it), then the sound's name to play it for the whole table. Turn the row off with *Creature sounds in the mini player*. See [[The Director]] for how creatures are matched to sounds.

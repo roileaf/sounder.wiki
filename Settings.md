@@ -81,6 +81,7 @@ Every feature has its own switch under **Game Settings → Sounder**. *World* se
 | **Creature sounds** | on | Built soundscapes get spot effects for the visible creatures on the scene. Edit the word links under *Creature sounds* (button above the settings). |
 | **Music fits the moment** | on | Outside combat, quiet scenes avoid loud, busy music. |
 | **Creature sounds in the mini player** (per user) | on | The mini player lists creature sounds to listen to and play by hand. |
+| **Only creatures in the fight** (per user) | on | During a fight, that list shows only the creatures in initiative, not everyone on the scene. |
 | **Playlist ambience in the mini player** (per user) | on | Ambience from a scene's own playlist (or any looping or ambience-tagged track) shows in the mini player's Ambience block, with its volume. |
 | **Pause buttons on layers** (per user) | on | Each ambience layer in the mini player and the mixer gets a pause button. Paused Syrinscape sounds start over when played again. |
 | **Show a Syrinscape mood's sounds** (per user) | on | Under a playing mood, list its sounds, each with its own volume; the ones playing now are lit. |

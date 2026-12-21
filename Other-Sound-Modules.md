@@ -27,7 +27,7 @@ The first reload after installing or enabling a module scans its folder once. Se
 
 With the free **Tabletop RPG Music - Filter & Importer** module and any Tabletop RPG Music pack (the free module, Patreon, or Marketplace packs), every track of the pack gets the composer's own tags: its scene (tavern, dungeon, forest, ruins, boss…), its type (combat, suspense) and its mood (peaceful, dark, heroic, festive…). This works for tracks in their compendium playlists and for tracks you imported into your own playlists. The director then finds the right track by what it's made for, not just by its name.
 
-Setting, timbre and genre tags (fantasy, orchestral, sci-fi) aren't used. The tags work even with the pack and the importer installed but not enabled; enable the pack to use its compendium playlists.
+The composer's setting tags (fantasy, science fiction, cyberpunk, modern) tell the director which games a track fits, for *Keep to the game's genre*; a track made for several fits each of them. Timbre tags (orchestral, electronic) aren't used. The tags work even with the pack and the importer installed but not enabled; enable the pack to use its compendium playlists.
 
 Setting: *Tabletop RPG Music tags*.
 
