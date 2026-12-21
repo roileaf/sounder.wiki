@@ -29,7 +29,7 @@ A mood heard in the audio **never contradicts the name**: a track called "Action
 Four options, each with its own switch in the analyzer's footer (and in the [[Settings]]):
 
 - **Combat music from its peak**: when the [[director|The Director]] starts combat music that builds up slowly, it starts where the track reaches full strength. Only when that point is within the first 90 seconds and the first half of the track.
-- **Even volume**: quiet music and ambience play a little louder and loud ones softer (from −9 to +6 dB), so changing tracks never jumps in volume. Your own volume sliders still work on top.
+- **Even volume**: loud music and ambience play softer (by up to 9 dB), so changing tracks jumps less in volume. Nothing ever plays louder than you set it. Your own volume sliders still work on top.
 - **Skip silence**: music and ambience start where the sound begins, end where it stops, and loop without the dead air in between. Effects are never trimmed. A track you switch to loop while it plays loops from the end of the file, so you hear its silence at the end once per loop; one that starts looping skips it.
 - **No music in ambience**: ambience files with music in them are marked, and the director never picks them as ambience.
 
