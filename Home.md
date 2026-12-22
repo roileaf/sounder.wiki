@@ -21,7 +21,6 @@
 - [[Other Sound Modules]]: compendium playlists, Tabletop RPG Music, Ivan Duch, MGS Toolbox, Soundbrett, PF2e Creature Sounds and more
 - [[Area Soundscapes]]: regions that play a soundscape while the party is inside
 - [[Journal Links]]: play buttons in your journal pages
-- [[Importing from Playlist Plus]]
 - [[Settings]]
 - [[Macro API]]
 - [[Troubleshooting]]
