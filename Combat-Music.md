@@ -25,6 +25,8 @@ When the director picks, it reads the encounter as it goes. In PF2e that's the t
 
 It only ever moves forward, never back down, and it keeps following the fight after a reload. When a fight track the director picked ends, it plays another for the same stage, so the fight never falls silent. Each stage goes through **12 tracks** (when your library has that many) before one comes round again. Turn it off with *Combat music follows the fight*.
 
+To choose by hand how hard the music hits, turn the **tension dial** in the mini player, from Light to Epic. These changes then wait until you slide it back to *By fight*. See [[The Director]].
+
 If you stop the music during a fight, it stays off: a new stage doesn't start it again.
 
 When a fight starts or reaches its next stage, the old track cuts into a fading echo and the new one comes in fast. See *DJ transitions* on [[The Deck]].

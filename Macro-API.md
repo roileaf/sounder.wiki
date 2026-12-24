@@ -36,6 +36,7 @@ sounder.addLayer(uuid);      // add (or remove) an ambience layer
 sounder.library();           // the indexed library: name, kind, tags, key, length…
 sounder.suggest();           // what the director suggests for the scene
 sounder.playSuggestion();    // play it
+sounder.tension(4);          // turn the tension dial: 0 (by scene) to 5 (dread)
 ```
 
 ## Track analysis

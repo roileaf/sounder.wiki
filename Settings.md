@@ -17,6 +17,7 @@ On the settings page they are sorted into folding groups: Director, Music and vo
 | True crossfade | world | Start the next track while the current one fades out, so playlists blend without a gap. |
 | Default fade (seconds) | world | Fade used when music or ambience without its own fade starts, stops or changes. Soundboard playlists never fade. 0 turns it off. |
 | DJ transitions | world | The old track is muffled as it leaves while the new one opens up; when a fight starts or turns, it cuts into a fading echo. See [[The Deck]]. |
+| Tension dial | world | The slider in the mini player that sets how tense the music is. See [[The Director]]. |
 | Match the tempo | world | Among tracks that fit about equally, the director prefers one about as fast as the music playing. |
 | Show why music plays | world | The Sounder window and the mini player say what started the music. See [[The Deck]]. |
 | Show what's playing | world | Briefly show the track name to everyone when a new music track starts. |

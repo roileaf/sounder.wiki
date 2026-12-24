@@ -39,6 +39,19 @@ The suggestion leaves out what you already used: music played lately comes back 
 
 The arrow at the top right of the card shows or hides the details (why it fits, the alternatives). The card stays the way you leave it.
 
+## The tension dial
+
+The slider under the music in the [[Mini Player]] sets how tense the music should be: **By scene, Calm, Uneasy, Tense, Menacing, Dread**. Let go of it and the music blends into a track that fits both the place and the tension, and what follows stays at that level.
+
+- The dial's mood replaces the scene's, so a "Dark Forest" can be calm. The place, weather, genre, key, tempo and *Never suggest* still count.
+- It goes by each track's mood tags and by how intense it was [[heard to sound|Track Analyzer]]. Syrinscape can't be measured, so its music goes by its tags only.
+- While nothing plays, the dial starts nothing; it only changes what the director suggests.
+- Tracks it picks aren't remembered as favourites for the scene.
+
+**In a fight** it sets how hard the music hits: **By fight, Light, Steady, Fierce, Brutal, Epic**. While it's turned, the [[fight's own changes|Combat Music]] wait.
+
+All the way left, the music goes back to your combat playlist or the soundscape that's on, or else to the director's pick. The dial returns there by itself when you activate another scene, and when a fight starts or ends. It needs the director on. Turn it off with *Tension dial*.
+
 ## Modes
 
 | Mode | What happens |
